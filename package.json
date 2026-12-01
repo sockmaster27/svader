@@ -30,7 +30,7 @@
         "@sveltejs/kit": "^3.4.0",
         "@sveltejs/package": "^3.0.3",
         "@sveltejs/vite-plugin-svelte": "^7.3.2",
-        "@types/node": "^26.6.6",
+        "@types/node": "^26.6.11",
         "eslint": "^10.16.0",
         "eslint-plugin-svelte": "^3.24.1",
         "globals": "^17.14.0",
