@@ -28,7 +28,7 @@
         "@playwright/test": "1.62.1",
         "@sveltejs/adapter-auto": "^10.0.0",
         "@sveltejs/kit": "^3.6.0",
-        "@sveltejs/package": "^3.0.3",
+        "@sveltejs/package": "^4.0.1",
         "@sveltejs/vite-plugin-svelte": "^7.4.0",
         "@types/node": "^26.6.12",
         "eslint": "^10.17.0",
